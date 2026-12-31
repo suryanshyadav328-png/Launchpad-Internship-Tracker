@@ -1,0 +1,1 @@
+{"name":"internship-tracker","version":"1.0.0","private":true,"type":"module","description":"Local internship application tracker and SQLite REST API","engines":{"node":">=24"},"scripts":{"start":"node server.mjs","test":"node --test"}}
